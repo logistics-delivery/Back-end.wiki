@@ -10,7 +10,7 @@
 ***
 
 # 💡 공통 규칙
-* [commit 규칙](S.A)
+* [commit 규칙](Git-Commit-규칙)
 * [PR 규칙]
 * [브랜치 규칙]
 
