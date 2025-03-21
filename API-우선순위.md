@@ -1,4 +1,5 @@
 # 완료사항
+![image](https://github.com/user-attachments/assets/4232bf0f-9ffe-486f-b816-54e80a2a582f)
 
 ## 상품 API - 담당자: 서진영
 - [x] 상품 생성
