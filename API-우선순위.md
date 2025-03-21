@@ -1,6 +1,16 @@
 # 완료사항
 ![image](https://github.com/user-attachments/assets/4232bf0f-9ffe-486f-b816-54e80a2a582f)
 
+***
+
+### 협업 지원계획(테크리드)
+
+슬랙 api 지원(필요시) 
+배송경로 관리 api 지원
+주문 api 지원
+
+***
+
 ## 상품 API - 담당자: 서진영
 - [x] 상품 생성
 - [x] 상품 단일 조회
@@ -15,15 +25,6 @@
 ## Common(Swagger)
 - [ ] Swagger 설정
 - [ ] product Swagger 적용
-
-
-## 결제 API - 담당자: 서진영
-- [ ] 결제 생성
-- [ ] 결제 단일 조회
-- [ ] 결제 목록 조회
-- [ ] 결제 수정
-- [ ] 결제 삭제
-- [ ] 결제 검색
 
 ---
 
