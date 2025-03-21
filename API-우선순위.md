@@ -1,4 +1,5 @@
 # 완료사항
+https://www.notion.so/teamsparta/1bd2dc3ef514809ab630d716e641f5ca?v=1bd2dc3ef51481b182d9000c8607f948
 ![image](https://github.com/user-attachments/assets/4232bf0f-9ffe-486f-b816-54e80a2a582f)
 
 ***
