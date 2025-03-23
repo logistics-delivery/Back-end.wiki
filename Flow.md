@@ -1,5 +1,5 @@
 # 전체 FLOW
-![image](https://github.com/user-attachments/assets/7dd875f8-9a70-4c6d-8058-c15f952b8b42)
+![image](https://github.com/user-attachments/assets/cb58a1a5-767f-4b4e-8252-1260695d7b62)
 
 ***
 
