@@ -1,3 +1,9 @@
+# 전체 FLOW
+![image](https://github.com/user-attachments/assets/7dd875f8-9a70-4c6d-8058-c15f952b8b42)
+
+***
+
+
 ## 인증,인가 flow
 ![제목 없는 다이어그램-페이지-3 drawio](https://github.com/user-attachments/assets/6eba43a2-0fca-4740-8c38-747420d1d18c)
 
