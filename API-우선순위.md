@@ -1,6 +1,5 @@
 # 완료사항
 https://www.notion.so/teamsparta/1bd2dc3ef514809ab630d716e641f5ca?v=1bd2dc3ef51481b182d9000c8607f948
-![image](https://github.com/user-attachments/assets/4232bf0f-9ffe-486f-b816-54e80a2a582f)
 
 ***
 
@@ -20,14 +19,14 @@ https://www.notion.so/teamsparta/1bd2dc3ef514809ab630d716e641f5ca?v=1bd2dc3ef514
 - [x] 상품 목록 조회
 - [x] 상품 수정
 - [x] 상품 삭제
-- [ ] 상품 검색
-- [ ] 상품 재고 감소
+- [X] 상품 검색
+- [X] 상품 재고 감소
 
 **총 7개 / 5개 구현**
 
 ## Common(Swagger)
-- [ ] Swagger 설정
-- [ ] product Swagger 적용
+- [X] Swagger 설정
+- [X] product Swagger 적용
 
 ---
 
@@ -43,10 +42,10 @@ https://www.notion.so/teamsparta/1bd2dc3ef514809ab630d716e641f5ca?v=1bd2dc3ef514
 - [x] 특정 출발 허브 → 도착 허브 경로 조회 (test 필요)
 - [x] 허브 간 경로 생성 (test 필요)
 - [x] 허브 간 경로 삭제 (test 필요)
-- [ ] 허브 간 경로 체크포인트 생성
-- [ ] 허브 간 경로 체크포인트 조회
-- [ ] 허브 입출고 처리
-- [ ] 특정 날짜별, 특정 허브의 입출고 내역 조회
+- [X] 허브 간 경로 체크포인트 생성
+- [X] 허브 간 경로 체크포인트 조회
+- [X] 허브 입출고 처리
+- [X] 특정 날짜별, 특정 허브의 입출고 내역 조회
 
 **11/15 구현 완료**
 
@@ -69,7 +68,7 @@ https://www.notion.so/teamsparta/1bd2dc3ef514809ab630d716e641f5ca?v=1bd2dc3ef514
 - [X] 슬랙 생성
 - [X] 슬랙 조회
 - [X] 슬랙 메세지 전송(API연동)
-- [ ] 슬랙 전체조회(검색)
+- [X] 슬랙 전체조회(검색)
 - [X] 슬랙 수정
 - [X] 슬랙 삭제
 
@@ -105,13 +104,13 @@ https://www.notion.so/teamsparta/1bd2dc3ef514809ab630d716e641f5ca?v=1bd2dc3ef514
 - [x] 배송 삭제
 - [X] 배송 검색
 - [X] 배송 담당자 생성
-- [ ] 배송 담당자 조회
+- [X] 배송 담당자 조회
 - [ ] 배송 담당자 검색
-- [ ] 배송 담당자 수정
-- [ ] 배송 담당자 삭제(?)
-- [ ] 배송 로그 생성
-- [ ] 배송 로그 조회
+- [X] 배송 담당자 수정
+- [X] 배송 담당자 삭제(?)
+- [X] 배송 로그 생성
+- [X] 배송 로그 조회
 - [ ] 배송 로그 전체 조회(?)
 - [ ] 배송 로그 검색
-- [ ] 배송 로그 수정(?)
-- [ ] 배송 로그 삭제
+- [X] 배송 로그 수정(?)
+- [X] 배송 로그 삭제
