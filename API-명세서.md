@@ -1,3 +1,4 @@
+https://www.notion.so/teamsparta/API-1b92dc3ef51481aa99dee74d5eefb324
 ![스크린샷 2025-03-17 오후 8 08 36](https://github.com/user-attachments/assets/93343135-c0ae-438a-8272-c106f9cbb59d)
 ![스크린샷 2025-03-17 오후 8 08 44](https://github.com/user-attachments/assets/82a15084-aeed-4335-b78c-ebf4873bb7c6)
 ![스크린샷 2025-03-17 오후 8 08 49](https://github.com/user-attachments/assets/72b385cc-f4f6-463b-9946-e42bb4be8693)
